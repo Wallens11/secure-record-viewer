@@ -1,0 +1,15 @@
+{
+  "apps": [
+    {
+      "id": "customers",
+      "label": "Customer Records",
+      "defaultQuery": "status = \"active\"",
+      "columns": [
+        { "fieldCode": "externalCustomerId", "label": "Customer ID" },
+        { "fieldCode": "displayName", "label": "Name" },
+        { "fieldCode": "status", "label": "Status" },
+        { "fieldCode": "renewalDate", "label": "Renewal" }
+      ]
+    }
+  ]
+}
